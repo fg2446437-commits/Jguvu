@@ -1,0 +1,6 @@
+{
+  "name": "سند",
+  "description": "تطبيق «سند» للمراسلة والمكالمات المحلية المشفرة بدون إنترنت مع مساعد ذكي مدمج وإدارة ملفات محلية",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path name="received_media" path="received_media/" />
+    <files-path name="received_images" path="received_images/" />
+    <files-path name="received_voice_notes" path="received_voice_notes/" />
+    <files-path name="received_files" path="received_files/" />
+    <files-path name="sent_media" path="sent_media/" />
+    <files-path name="voice_notes" path="voice_notes/" />
+    <files-path name="call_recordings" path="call_recordings/" />
+    <files-path name="ai_creations" path="ai_creations/" />
+    <files-path name="generated_docs" path="generated_docs/" />
+    <files-path name="all_internal" path="." />
+    <cache-path name="camera_temp" path="camera_temp/" />
+</paths>
